@@ -1,4 +1,4 @@
-# 🚀 Crypto Price Tracker
+# Crypto Price Tracker
 
 <div align="center">
 
@@ -21,11 +21,11 @@
 
 ---
 
-## 📊 Overview
+## Overview
 
 Crypto Price Tracker is a **professional-grade, multi-platform cryptocurrency intelligence system** that provides real-time prices, market data, watchlists, and price alerts across multiple interfaces. Built with no external API keys required, supporting offline-first PWA, Chrome extension with Manifest V3, Python/Node.js CLIs, and a FastAPI REST server.
 
-### ✨ Key Features
+### Key Features
 
 | Category | Features |
 |----------|----------|
@@ -40,14 +40,14 @@ Crypto Price Tracker is a **professional-grade, multi-platform cryptocurrency in
 
 ## 🎯 What's New (Latest Updates)
 
-### ✅ Batch 4 Improvements (Browser Extension)
+### Batch 4 Improvements (Browser Extension)
 - **Manifest V3 Compliance:** Full V3 manifest with proper permissions, CSP, and web accessible resources
 - **Enhanced UI:** Improved popup and options pages with accessibility features
 - **Better Architecture:** Rate limiting, request timeout handling, storage validation
 - **Security Hardening:** Input validation, sanitized notifications, secure message passing
 - **Full Documentation:** Complete testing guide and integration instructions
 
-### ✅ Batch 3 Improvements (Backend)
+### Batch 3 Improvements (Backend)
 - **Database Schema:** Optimized SQLite with proper indexes
 - **API Validation:** Request/response validation, error handling
 - **Rate Limiting:** Per-IP rate limiting to prevent abuse
@@ -58,7 +58,7 @@ Crypto Price Tracker is a **professional-grade, multi-platform cryptocurrency in
 - **Performance:** Lazy loading, image optimization, code splitting
 - **Accessibility:** ARIA labels, semantic HTML, keyboard navigation
 
-### ✅ Batch 1 Improvements (CI/CD)
+### Batch 1 Improvements (CI/CD)
 - **GitHub Actions:** Automated testing, linting, building
 - **Deployment:** Auto-deploy to GitHub Pages
 - **Quality Gates:** Security scanning, code coverage
@@ -180,16 +180,16 @@ python -m http.server 8080
 5. Extension appears in toolbar! 🎉
 
 **Features to test:**
-- ✅ View top cryptocurrencies
-- ✅ Click to add to watchlist
-- ✅ Create price alerts
-- ✅ Desktop notifications
-- ✅ Settings management
+- View top cryptocurrencies
+- Click to add to watchlist
+- Create price alerts
+- Desktop notifications
+- Settings management
 
 **For Complete Testing:**
 See [TESTING_GUIDE.md](./TESTING_GUIDE.md) for step-by-step instructions
 
-### 🐍 Python CLI
+### Python CLI
 
 **Installation:**
 ```bash
@@ -205,7 +205,7 @@ crypto-tracker watch            # Manage watchlist
 crypto-tracker alert BTC 50000  # Set price alert
 ```
 
-### 📦 Node.js CLI
+### Node.js CLI
 
 **Installation:**
 ```bash
@@ -221,7 +221,7 @@ crypto-tracker price BTC        # Get Bitcoin price
 crypto-tracker watch BTC        # Add to watchlist
 ```
 
-### 🔌 API Server
+### API Server
 
 **Start Server:**
 ```bash
@@ -250,7 +250,7 @@ curl http://localhost:8000/market-stats
 curl http://localhost:8000/trending
 ```
 
-### 🐳 Docker
+### Docker
 
 **Web App Only:**
 ```bash
@@ -268,7 +268,7 @@ docker-compose up
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 ### Web App (localStorage)
 ```javascript
@@ -316,7 +316,7 @@ LOG_LEVEL=INFO
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Quick Test (5 minutes)
 ```bash
@@ -335,14 +335,14 @@ cd api-server && python main.py
 
 ### Complete Testing
 See [TESTING_GUIDE.md](./TESTING_GUIDE.md) for:
-- ✅ Web app testing (PWA, offline, mobile)
-- ✅ API server testing (endpoints, rate limiting)
-- ✅ Browser extension testing (popup, notifications, settings)
-- ✅ CI/CD pipeline verification
-- ✅ Integration testing
-- ✅ Security testing
-- ✅ Cross-browser compatibility
-- ✅ Performance benchmarks
+- Web app testing (PWA, offline, mobile)
+- API server testing (endpoints, rate limiting)
+- Browser extension testing (popup, notifications, settings)
+- CI/CD pipeline verification
+- Integration testing
+- Security testing
+- Cross-browser compatibility
+- Performance benchmarks
 
 ### Run Tests
 ```bash
@@ -358,18 +358,18 @@ cd api-server && python main.py            # Test API
 
 ---
 
-## 📦 Deployment
+## Deployment
 
-### 🌐 GitHub Pages (Web App)
+### GitHub Pages (Web App)
 
 Auto-deploys when you push to `main`:
 ```
 https://abdulboyprogramming-arch.github.io/crypto-price-tracker/web-app/
 ```
 
-**Status:** ✅ Live and production-ready
+**Status:** Live and production-ready
 
-### 🧩 Browser Extension Stores
+### Browser Extension Stores
 
 **Chrome Web Store:**
 ```
@@ -386,7 +386,7 @@ https://abdulboyprogramming-arch.github.io/crypto-price-tracker/web-app/
 3. Review process: 1-7 days
 ```
 
-### 🔌 API Server Deployment
+### API Server Deployment
 
 **Heroku:**
 ```bash
@@ -401,7 +401,7 @@ docker build -f docker/Dockerfile.api -t api .
 docker run -p 8000:8000 api
 ```
 
-### 📦 PyPI (Python CLI)
+### PyPI (Python CLI)
 
 ```bash
 cd cli-tools/python-cli
@@ -415,7 +415,7 @@ pip install crypto-tracker
 crypto-tracker top
 ```
 
-### 📦 NPM (Node.js CLI)
+### NPM (Node.js CLI)
 
 ```bash
 cd cli-tools/node-cli
@@ -430,7 +430,7 @@ crypto-tracker top
 
 ---
 
-## 🔄 Versioning & Releases
+## Versioning & Releases
 
 ### Create a Release
 
@@ -457,20 +457,20 @@ git push origin v1.0.1
 ```
 ## v1.0.1 - 2026-06-01
 
-### ✨ Features
+### Features
 - Added currency selector to web app
 
-### 🐛 Fixes
+### Fixes
 - Fixed API rate limiting edge case
 - Fixed dark theme toggle persistence
 
-### 📚 Docs
+### Docs
 - Updated testing guide with new screenshots
 ```
 
 ---
 
-## 🛠️ Technologies & Stack
+## Technologies & Stack
 
 | Component | Stack |
 |-----------|-------|
@@ -485,19 +485,19 @@ git push origin v1.0.1
 
 ---
 
-## 🔐 Security & Privacy
+## Security & Privacy
 
-### ✅ No API Keys Required
+### No API Keys Required
 - Uses public APIs (CoinGecko, Binance)
 - No authentication needed
 - Fully open source
 
-### ✅ Privacy First
+### Privacy First
 - All data stored locally (browser storage)
 - No server-side user tracking
 - Optional desktop notifications only
 
-### ✅ Security Features
+### Security Features
 - Content Security Policy (CSP) enabled
 - Input validation on all forms
 - Rate limiting on API endpoints
@@ -506,7 +506,7 @@ git push origin v1.0.1
 
 ---
 
-## 📊 Comparison Table
+## Comparison Table
 
 | Feature | Web App | Extension | Python CLI | Node CLI | API |
 |---------|---------|-----------|-----------|----------|-----|
@@ -572,14 +572,14 @@ security: Security fix
 MIT License - See [LICENSE](LICENSE) file for details.
 
 You are free to:
-- ✅ Use commercially
-- ✅ Modify the code
-- ✅ Distribute
-- ✅ Use privately
+- Use commercially
+- Modify the code
+- Distribute
+- Use privately
 
 You must:
-- ✅ Include license notice
-- ✅ State changes made
+- Include license notice
+- State changes made
 
 ---
 
